@@ -11,6 +11,8 @@ import sys
 import tempfile
 from dataclasses import dataclass
 
+import utils.transport
+import utils.session
 VARIANT_RE = re.compile(r"^\s*([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(\d+)\s*,")
 GAP_COMMENT_RE = re.compile(r"reserved|gap|skip|section|----|intentional|concurrent", re.I)
 
